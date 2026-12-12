@@ -2,9 +2,9 @@
 <img align="center" width="200" height="190" src="https://gifdb.com/images/branded/high/tony-stark-handsome-smirk-f89t34kngar8z3bx.gif">
 </div>
 
-# Olá! Eu sou Robson do Nascimento 👋
+# Olá! Eu sou Robson do Nascimento 
 
-### 🎓 Estudante de Análise e Desenvolvimento de Sistemas | QA & Desenvolvedor
+###  Estudante de Análise e Desenvolvimento de Sistemas | QA & Desenvolvedor
 
 Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em Tecnologia da Informação, Qualidade de Software e Desenvolvimento de Sistemas.
 
@@ -12,7 +12,7 @@ Atualmente, direciono meus estudos para **Quality Assurance (QA)**, com foco em 
 
 ---
 
-## 🧪 Quality Assurance (QA)
+##  Quality Assurance (QA)
 
 Ferramentas que utilizo em estudos e projetos de qualidade e automação de testes:
 
@@ -30,7 +30,7 @@ Ferramentas que utilizo em estudos e projetos de qualidade e automação de test
 - Validação de cenários e regras de negócio.
 - BDD (Behavior Driven Development).
 
-## 💻 Desenvolvimento
+##  Desenvolvimento
 
 Linguagens e tecnologias que utilizo em projetos acadêmicos e pessoais:
 
@@ -59,7 +59,7 @@ Ferramentas utilizadas para colaboração, organização e apoio ao desenvolvime
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-## 📂 Projetos em destaque
+##  Projetos em destaque
 
 | Projeto | Descrição |
 |---|---|
@@ -69,7 +69,7 @@ Ferramentas utilizadas para colaboração, organização e apoio ao desenvolvime
 | [Sistema de Cursos API](https://github.com/robson-nascimentojr/Sistema_De_Cursos_API) | API de gerenciamento de cursos utilizando FastAPI e MySQL. |
 | [Projeto UPA](https://github.com/robson-nascimentojr/projeto-upa-sistema) | Sistema de triagem inteligente desenvolvido em Python. |
 
-## 🎯 Objetivo
+##  Objetivo
 
 Continuar evoluindo na área de tecnologia, aprofundando meus conhecimentos em **Quality Assurance, automação de testes e desenvolvimento de software**.
 
@@ -78,5 +78,5 @@ Acredito no aprendizado contínuo, na prática e na construção de soluções q
 ---
 
 <p align="center">
-  <strong>Code. Learn. Test. Improve. Repeat. 🚀</strong>
+  <strong>Code. Learn. Test. Improve. Repeat. </strong>
 </p>
