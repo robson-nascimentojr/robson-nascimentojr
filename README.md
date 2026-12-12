@@ -1,5 +1,5 @@
 <div align="center">
-<img align="center" width="188" height="190" src="https://i.pinimg.com/originals/2b/fb/47/2bfb478b95c2a61460cef872ce1769cf.gif">
+<img align="center" width="200" height="190" src="https://gifdb.com/images/branded/high/tony-stark-handsome-smirk-f89t34kngar8z3bx.gif">
 </div>
 
 # Olá! Eu sou Robson do Nascimento 👋
