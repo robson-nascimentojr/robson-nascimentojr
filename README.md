@@ -1,7 +1,9 @@
 <div align="center">
 <img align="center" width="200" height="190" src="https://gifdb.com/images/branded/high/tony-stark-handsome-smirk-f89t34kngar8z3bx.gif">
 </div>
-
+<a href="https://www.linkedin.com/in/robson-nascimento-s-junior-498773334/">
+  <img align="right" alt="Linkedin" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" />
+</a>
 # Olá! Eu sou Robson do Nascimento 
 
 ###  Estudante de Análise e Desenvolvimento de Sistemas | QA & Desenvolvedor
